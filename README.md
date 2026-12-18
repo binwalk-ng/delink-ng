@@ -1,5 +1,7 @@
 # delink-ng
 
+[![Crates.io](https://img.shields.io/crates/v/delink-ng.svg)](https://crates.io/crates/delink-ng)
+
 A crypto library to decrypt various encrypted D-Link firmware images.
 
 A fork of [delink](https://github.com/devttys0/delink) by [@devttys0](https://github.com/devttys0).
